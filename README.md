@@ -11,7 +11,7 @@ This provides user agent-related functionality to CSS4J.
 All the classes in the binary package have been compiled with a [Java compiler](https://adoptium.net/)
 set to 1.8 compiler compliance level, except the `module-info.java` file.
 
-Building this module requires JDK 11 or higher.
+Although it can be run with Java 8, building this module requires JDK 11 or higher.
 
 <br/>
 
@@ -40,8 +40,9 @@ repositories {
         content {
             // Include all the groups used by popular io.sf.* projects
             includeGroupByRegex 'io\\.sf\\..*'
+            includeGroup 'io.github.carlosame'
 
-            // Alternatively:
+            // Alternative to the regexp:
             //includeGroup 'io.sf.carte'
             //includeGroup 'io.sf.jclf'
         }
@@ -69,12 +70,12 @@ and optional library packages are the following:
 ### Compile-time dependencies
 
 - The [css4j](https://github.com/css4j/css4j/releases) library (and its transitive
-  dependencies); version 6.0 or higher is recommended.
+  dependencies); version 6.2.2 or higher is recommended.
 
 - The [xml-dtd](https://github.com/css4j/xml-dtd) library; version 4.2.1 or
   higher is recommended.
 
-- The [validator.nu html5 parser](https://about.validator.nu/htmlparser/).
+- The [validator.nu html5 parser](https://github.com/carlosame/htmlparser).
 
 - [SLF4J](http://www.slf4j.org/), which is a logging package.
 

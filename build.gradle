@@ -16,7 +16,7 @@ plugins {
 }
 
 group = 'io.sf.carte'
-version = '6.1-SNAPSHOT'
+version = '6.1'
 
 description = 'css4j-agent'
 
