@@ -35,7 +35,7 @@ dependencies {
 			prefer '4.3'
 		}
 	}
-	implementation 'io.github.carlosame:htmlparser:1.5'
+	implementation 'io.github.carlosame:htmlparser:1.5.1'
 	/*
 	 * The next dependency is not required for compiling, but it was optional
 	 * in the core module and is mandatory for user agents. So it is set as a
