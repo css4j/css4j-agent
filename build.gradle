@@ -44,7 +44,7 @@ dependencies {
 	api('org.slf4j:slf4j-api') {
 		version {
 			require '[1.7.28,)'
-			prefer '2.0.17'
+			prefer '2.0.20'
 		}
 	}
 	testImplementation group: 'io.sf.carte', name: 'css4j', classifier: 'tests', version: '6.2.2'
